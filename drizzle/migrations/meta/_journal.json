@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797222276359,
+      "tag": "0000_import_shalom_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797226096093,
+      "tag": "0001_restrict_unused_cloud_reads",
+      "breakpoints": true
+    }
+  ]
+}
